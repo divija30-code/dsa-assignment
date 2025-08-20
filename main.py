@@ -64,12 +64,11 @@ class StudentLinkedList:
 if __name__ == "__main__":
     records = StudentLinkedList()
 
-    # Adding 5 students
-    records.add_student(44, "Pranav", "CSE", 8.9)
-    records.add_student(56, "Divija", "Mech", 8.5)
-    records.add_student(38, "Vishakan", "ME", 6.2)
-    records.add_student(5, "Bala Girish", "CSE", 8.8)
-    records.add_student(14, "Hariharan", "EEE", 9.3)
+    records.add_student(56, "Divija", "CSE", 9.8)
+    records.add_student(25, "Nhihare", "MBBS", 9.0)
+    records.add_student(44, "Harshith", "AIDS", 8.9)
+    records.add_student(5, "Hamsika", "AIML", 9.2)
+    records.add_student(14, "Likith", "EEE", 6.7)
 
     print("\nAll Records:")
     records.display_students()
